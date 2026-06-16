@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "zovda"
+version = "0.1.0"
+description = "Official Python SDK for Zovda — the Data / AI API delivery & billing hub (MCP-native)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Zovda PTE. LTD.", email = "lucas@zovda.com" }]
+keywords = [
+  "zovda", "data api", "ai api", "python sdk", "api client", "rest api",
+  "mcp", "model context protocol", "ai agents", "llm", "rag",
+  "social listening", "social media monitoring", "sentiment analysis",
+  "brand monitoring", "market intelligence", "competitor analysis",
+  "kol", "influencer marketing", "data pipeline", "pay-as-you-go",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = ["requests>=2.25"]
+
+[project.urls]
+Homepage = "https://www.zovda.com"
+Documentation = "https://www.zovda.com"
+Source = "https://github.com/zovda/zovda-python"
+
+[tool.hatch.build.targets.wheel]
+packages = ["zovda"]
